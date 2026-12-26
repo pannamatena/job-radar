@@ -51,7 +51,7 @@ var (
 // Default limits. These are deliberately conservative; see ADR-0022.
 const (
 	defaultTimeout          = 15 * time.Second
-	defaultMaxResponseBytes = 10 << 20 // 10 MiB
+	defaultMaxResponseBytes = 32 << 20 // 32 MiB; Anthropic's Greenhouse board with content=true is ~11 MB and growing
 	defaultMinHostInterval  = 1 * time.Second
 	defaultMaxInFlight      = 2
 	defaultMaxRequests      = 200
